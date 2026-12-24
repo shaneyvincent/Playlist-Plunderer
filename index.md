@@ -1,16 +1,15 @@
-# PlaylistPlunderer
+---
+title: "Playlist Plunderer | Music recognition and metadata for DJs"
+description: "Identify songs and organize iTunes music tags with Playlist Plunderer. Get the app, the user guide and license information."
+---
 
-An advanced macOS audio-recognition app that supports both **Intel** and **Apple Silicon** (ARM).
-Trial-based licensing, mic entitlements, Rust-based Shazam core bridging, and more.
+# Playlist Plunderer
 
-## Buy Now
+Playlist Plunderer identifies music and helps DJs clean up track titles, artists, albums, genres and years in their iTunes libraries. Prepare playlists for Serato or Rekordbox with consistent tags.
 
-[Click here to purchase or download a trial](YourGumroadOrItchLink)
+## Downloads and licensing
 
-**Key Features**:
-- Cross-architecture universal `.app`
-- Microphone usage & code-signing
-- Notarized & sandbox entitlements
-- ECDSA-based licensing system
+[Visit the official Playlist Plunderer website](https://playlistplunderer.com/) for downloads, trial information and licenses. Mac builds support Intel and Apple silicon.
 
-*(Full source code is private. For more details, contact me or see my [private repo info](mailto:you@example.com).)*
+[Read the Playlist Plunderer user guide](https://playlistplunderer.com/images/Playlist%20Plunderer%20Guide.pdf)
+
